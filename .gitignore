@@ -1,0 +1,21 @@
+.DS_Store
+Thumbs.db
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+.idea/
+.vscode/
+
+dist/
+build/
+*.egg-info/
+
+# Local preview and QA output. Published frames, GIFs, and WebP assets are tracked.
+.preview/
+.qa/

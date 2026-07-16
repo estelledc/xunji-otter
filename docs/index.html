@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="循迹獭：可安装进 Codex 的 v2 动画宠物与开源扩展动作包。">
+    <title>循迹獭 · Xunji Otter</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CODEX V2 PET · OPEN ASSET PACK</p>
+        <h1>循迹獭</h1>
+        <p class="lede">沿证据追到根因，先检查边界再行动，把每次学习都变成下一次能直接使用的线索。</p>
+        <div class="facts" aria-label="核心规格">
+          <span>8 × 11 图集</span><span>16 个方向</span><span>6 组扩展动作</span>
+        </div>
+      </div>
+      <img class="hero-art" src="../previews/codex/contact-sheet.png" alt="循迹獭 Codex v2 动画总览">
+    </header>
+
+    <main>
+      <section class="contract" aria-labelledby="contract-title">
+        <p class="section-index">01 / RUNTIME CONTRACT</p>
+        <h2 id="contract-title">核心包严格兼容，扩展动作独立演进</h2>
+        <p>Codex v2 只读取固定 11 行。仓库不会为了增加动作而破坏可安装包；新增动画由开放 manifest、透明帧和 GIF 提供给预览页与未来适配器。</p>
+        <code>packages/codex/xunji-otter/</code>
+      </section>
+
+      <section aria-labelledby="gallery-title">
+        <p class="section-index">02 / EXTRA MOTIONS</p>
+        <h2 id="gallery-title">把工作习惯做成动作语言</h2>
+        <div id="animation-grid" class="grid" aria-live="polite"></div>
+        <p id="load-error" class="error" hidden>动画清单读取失败。请从仓库根目录启动本地静态服务器。</p>
+      </section>
+    </main>
+
+    <footer>Code MIT · Visual assets CC BY 4.0 · Built for evidence-first work</footer>
+    <script src="app.js" defer></script>
+  </body>
+</html>

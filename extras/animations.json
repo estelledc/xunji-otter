@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "petId": "xunji-otter",
+  "pathBase": "extras",
+  "animations": [
+    {
+      "id": "trace-evidence",
+      "name": "循证追踪",
+      "meaning": "循迹獭沿着青色线索逐步确认事实，而不是凭第一印象下结论。",
+      "frameCount": 6,
+      "durationMs": 840,
+      "frames": [
+        "frames/trace-evidence/01.webp",
+        "frames/trace-evidence/02.webp",
+        "frames/trace-evidence/03.webp",
+        "frames/trace-evidence/04.webp",
+        "frames/trace-evidence/05.webp",
+        "frames/trace-evidence/06.webp"
+      ],
+      "gif": "gifs/trace-evidence.gif"
+    },
+    {
+      "id": "check-gate",
+      "name": "检查门禁",
+      "meaning": "行动前拨动金色门扣，确认范围、验证和安全边界已经满足。",
+      "frameCount": 6,
+      "durationMs": 900,
+      "frames": [
+        "frames/check-gate/01.webp",
+        "frames/check-gate/02.webp",
+        "frames/check-gate/03.webp",
+        "frames/check-gate/04.webp",
+        "frames/check-gate/05.webp",
+        "frames/check-gate/06.webp"
+      ],
+      "gif": "gifs/check-gate.gif"
+    },
+    {
+      "id": "archive-note",
+      "name": "归档笔记",
+      "meaning": "把验证过的结论整理成卡片，收入挎包，留给下一次直接复用。",
+      "frameCount": 6,
+      "durationMs": 960,
+      "frames": [
+        "frames/archive-note/01.webp",
+        "frames/archive-note/02.webp",
+        "frames/archive-note/03.webp",
+        "frames/archive-note/04.webp",
+        "frames/archive-note/05.webp",
+        "frames/archive-note/06.webp"
+      ],
+      "gif": "gifs/archive-note.gif"
+    },
+    {
+      "id": "handoff",
+      "name": "清晰交接",
+      "meaning": "递出包含目标、证据、边界和下一步的接班卡，让工作可以自然继续。",
+      "frameCount": 6,
+      "durationMs": 960,
+      "frames": [
+        "frames/handoff/01.webp",
+        "frames/handoff/02.webp",
+        "frames/handoff/03.webp",
+        "frames/handoff/04.webp",
+        "frames/handoff/05.webp",
+        "frames/handoff/06.webp"
+      ],
+      "gif": "gifs/handoff.gif"
+    },
+    {
+      "id": "celebrate",
+      "name": "验证通过",
+      "meaning": "门禁全部通过后，循迹獭举起珊瑚色标签，做一次短促而克制的庆祝。",
+      "frameCount": 4,
+      "durationMs": 640,
+      "frames": [
+        "frames/celebrate/01.webp",
+        "frames/celebrate/02.webp",
+        "frames/celebrate/03.webp",
+        "frames/celebrate/04.webp"
+      ],
+      "gif": "gifs/celebrate.gif"
+    },
+    {
+      "id": "power-down",
+      "name": "收工休息",
+      "meaning": "合上挎包、放低尾巴并安静蜷卧，表达任务结束和上下文妥善保存。",
+      "frameCount": 6,
+      "durationMs": 1200,
+      "frames": [
+        "frames/power-down/01.webp",
+        "frames/power-down/02.webp",
+        "frames/power-down/03.webp",
+        "frames/power-down/04.webp",
+        "frames/power-down/05.webp",
+        "frames/power-down/06.webp"
+      ],
+      "gif": "gifs/power-down.gif"
+    }
+  ]
+}
