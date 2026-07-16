@@ -1,42 +1,171 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="循迹獭：可安装进 Codex 的 v2 动画宠物与开源扩展动作包。">
-    <title>循迹獭 · Xunji Otter</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <header class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">CODEX V2 PET · OPEN ASSET PACK</p>
-        <h1>循迹獭</h1>
-        <p class="lede">沿证据追到根因，先检查边界再行动，把每次学习都变成下一次能直接使用的线索。</p>
-        <div class="facts" aria-label="核心规格">
-          <span>8 × 11 图集</span><span>16 个方向</span><span>6 组扩展动作</span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f3">
+  <meta name="description" content="循迹獭：一只可安装进 Codex 的 v2 动画宠物，以及独立演进的开源扩展动作包。">
+  <title>循迹獭 Xunji Otter｜Codex v2 动画宠物</title>
+  <link rel="canonical" href="https://estelledc.github.io/xunji-otter/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="Jason Xun">
+  <meta property="og:title" content="循迹獭 Xunji Otter｜Codex v2 动画宠物">
+  <meta property="og:description" content="沿证据追到根因，先检查边界再行动。可安装核心包与六组开放扩展动作。">
+  <meta property="og:url" content="https://estelledc.github.io/xunji-otter/">
+  <meta property="og:image" content="https://estelledc.github.io/xunji-otter/assets/og-showcase.png">
+  <meta property="og:image:width" content="1716">
+  <meta property="og:image:height" content="1464">
+  <meta property="og:image:alt" content="循迹獭六组扩展动作的动画总览">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="循迹獭 Xunji Otter｜Codex v2 动画宠物">
+  <meta name="twitter:description" content="可安装的 Codex v2 宠物、固定运行时协议与六组开放扩展动作。">
+  <meta name="twitter:image" content="https://estelledc.github.io/xunji-otter/assets/og-showcase.png">
+  <link rel="stylesheet" href="assets/jx/theme.css">
+  <link rel="stylesheet" href="assets/jx/base.css">
+  <link rel="stylesheet" href="assets/jx/components.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareSourceCode",
+      "name": "循迹獭 Xunji Otter",
+      "url": "https://estelledc.github.io/xunji-otter/",
+      "codeRepository": "https://github.com/estelledc/xunji-otter",
+      "license": ["https://opensource.org/license/mit", "https://creativecommons.org/licenses/by/4.0/"],
+      "inLanguage": ["zh-CN", "en"],
+      "author": {
+        "@type": "Person",
+        "@id": "https://estelledc.github.io/#person",
+        "name": "Jason Xun",
+        "url": "https://estelledc.github.io/"
+      }
+    }
+  </script>
+</head>
+<body data-core-rows="11" data-directions="16" data-extra-animations="6">
+  <a class="jx-skip-link" href="#main">跳到主要内容</a>
+  <header class="jx-site-header" aria-label="站点导航">
+    <div class="jx-site-header__inner">
+      <a class="jx-site-header__identity" href="#top" aria-label="循迹獭首页"><strong>循迹獭 Xunji Otter</strong><span>Codex v2 animated pet</span></a>
+      <nav class="jx-site-nav" aria-label="主导航">
+        <a href="#contract">Contract</a>
+        <a href="#motions">Motions</a>
+        <a href="#install">Install</a>
+        <a href="#evidence">Evidence</a>
+        <a href="https://github.com/estelledc/xunji-otter" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="otter-hero jx-container" id="top">
+        <div>
+          <div class="otter-kicker">
+            <span class="jx-chip">Shipped · v2 package</span>
+            <span class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Open character asset</span>
+          </div>
+          <h1>沿着证据，<br>找到下一步。</h1>
+          <p class="otter-lede">循迹獭是一只可直接安装进 Codex 的动画宠物。它把“追踪证据、检查门禁、归档结论、清晰交接”变成一套可观察、可验证、可继续扩展的角色语言。</p>
+          <p class="otter-summary-en" lang="en">An installable Codex v2 animated pet with a protocol-safe core atlas and a separate open animation layer for evidence-first work.</p>
+          <div class="otter-actions">
+            <a class="jx-action" href="#install">安装循迹獭</a>
+            <a class="jx-action jx-action--secondary" href="https://github.com/estelledc/xunji-otter" target="_blank" rel="noopener">查看源码 ↗</a>
+          </div>
         </div>
+        <figure class="otter-portrait">
+          <img src="assets/codex-contact-sheet.png" width="768" height="1386" alt="循迹獭 Codex v2 十一行核心动画图集预览" fetchpriority="high" decoding="async">
+          <figcaption>Codex v2 · 8 columns × 11 rows</figcaption>
+        </figure>
+      </header>
+
+      <aside class="jx-case-question jx-container" aria-label="本项目回答的问题">
+        <p class="jx-case-question__label">This project answers</p>
+        <strong class="jx-case-question__prompt">怎样在不破坏 Codex 固定精灵协议的前提下，让一个角色拥有清晰性格、可安装资产和继续扩展的动作语言？</strong>
+      </aside>
+
+      <div class="jx-container">
+        <ul class="jx-proof-rail" aria-label="项目事实">
+          <li><span class="jx-proof-rail__label">Core atlas</span><strong class="jx-proof-rail__value">8 × 11</strong><span class="jx-proof-rail__detail">1536 × 2288 WebP</span><span class="jx-source-tag">validated</span></li>
+          <li><span class="jx-proof-rail__label">Look directions</span><strong class="jx-proof-rail__value">16</strong><span class="jx-proof-rail__detail">每步 22.5°</span><span class="jx-source-tag">v2 contract</span></li>
+          <li><span class="jx-proof-rail__label">Extra motions</span><strong class="jx-proof-rail__value">6</strong><span class="jx-proof-rail__detail">独立 manifest 与 GIF</span><span class="jx-source-tag">open assets</span></li>
+          <li><span class="jx-proof-rail__label">Install files</span><strong class="jx-proof-rail__value">2</strong><span class="jx-proof-rail__detail">pet.json + spritesheet</span><span class="jx-source-tag">scoped package</span></li>
+        </ul>
       </div>
-      <img class="hero-art" src="../previews/codex/contact-sheet.png" alt="循迹獭 Codex v2 动画总览">
-    </header>
 
-    <main>
-      <section class="contract" aria-labelledby="contract-title">
-        <p class="section-index">01 / RUNTIME CONTRACT</p>
-        <h2 id="contract-title">核心包严格兼容，扩展动作独立演进</h2>
-        <p>Codex v2 只读取固定 11 行。仓库不会为了增加动作而破坏可安装包；新增动画由开放 manifest、透明帧和 GIF 提供给预览页与未来适配器。</p>
-        <code>packages/codex/xunji-otter/</code>
+      <section class="otter-section jx-container" id="contract">
+        <div class="otter-section__heading">
+          <div><p class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Runtime contract</p><h2>核心包稳定，扩展动作独立演进。</h2></div>
+          <p>Codex v2 只读取固定 11 行。仓库不会为了增加动作而修改核心图集协议；额外动作由独立 manifest、透明帧和 GIF 提供给展示页与未来适配器。</p>
+        </div>
+        <div class="otter-card-grid">
+          <article class="otter-card"><span class="otter-index">01 / Installable core</span><h3>只交付 Codex 真正读取的文件</h3><p><code>pet.json</code> 声明 v2 协议与图集路径，<code>spritesheet.webp</code> 保持固定尺寸、透明通道和有效帧分布。</p></article>
+          <article class="otter-card"><span class="otter-index">02 / Open extension</span><h3>动作语义不挤进运行时协议</h3><p><code>extras/animations.json</code> 描述动作名称、意义、帧数、节奏与相对路径，保持可移植和可复用。</p></article>
+        </div>
       </section>
 
-      <section aria-labelledby="gallery-title">
-        <p class="section-index">02 / EXTRA MOTIONS</p>
-        <h2 id="gallery-title">把工作习惯做成动作语言</h2>
-        <div id="animation-grid" class="grid" aria-live="polite"></div>
-        <p id="load-error" class="error" hidden>动画清单读取失败。请从仓库根目录启动本地静态服务器。</p>
+      <section class="otter-section jx-container" id="motions">
+        <div class="otter-section__heading">
+          <div><p class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Six extra motions</p><h2>把工作习惯做成动作语言。</h2></div>
+          <p>六组扩展动画不声称是 Codex 当前状态；它们是独立开放资产，用于 README、静态展示、社交预览与未来适配器。</p>
+        </div>
+        <div id="animation-grid" class="otter-motion-grid" aria-live="polite">
+          <p class="otter-loading">正在读取动作清单…</p>
+        </div>
+        <noscript><p class="otter-note">动作画廊需要 JavaScript；完整总览仍可在下方查看。</p></noscript>
+        <p id="load-error" class="otter-error" hidden>动画清单读取失败，请直接查看仓库中的 <code>extras/animations.json</code>。</p>
+        <figure class="otter-overview">
+          <img src="assets/og-showcase.png" width="1716" height="1464" alt="循迹獭六组扩展动作的逐帧总览" loading="lazy" decoding="async">
+          <figcaption>循证追踪 · 检查门禁 · 归档笔记 · 清晰交接 · 验证通过 · 收工休息</figcaption>
+        </figure>
       </section>
-    </main>
 
-    <footer>Code MIT · Visual assets CC BY 4.0 · Built for evidence-first work</footer>
-    <script src="app.js" defer></script>
-  </body>
+      <section class="otter-section jx-container" id="install">
+        <div class="otter-run">
+          <div><p class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Install safely</p><h2>先验证和预览，再写入 Codex。</h2><p>需要 Python 3.10 或更高版本。安装器默认拒绝覆盖同名宠物，目标目录由 <code>CODEX_HOME</code> 决定。</p></div>
+          <pre><code>git clone https://github.com/estelledc/xunji-otter.git
+cd xunji-otter
+python -m pip install -r requirements-dev.txt
+make check
+python scripts/install.py --dry-run
+python scripts/install.py</code></pre>
+        </div>
+      </section>
+
+      <section class="otter-section jx-container" id="evidence">
+        <div class="otter-section__heading">
+          <div><p class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Evidence, not decoration</p><h2>页面上的规格都能回到仓库验证。</h2></div>
+          <p>展示页不把角色设定当作运行时能力，也不把额外 GIF 混进可安装包；发布前由脚本、测试和公开扫描分别检查这些边界。</p>
+        </div>
+        <ul class="otter-evidence-list">
+          <li><div><strong>Atlas</strong><p>验证 WebP 格式、1536 × 2288 尺寸、RGBA 透明通道和每行有效帧。</p></div><span class="jx-source-tag">validate_pet.py</span></li>
+          <li><div><strong>Manifest</strong><p>检查六组动作的帧数、相对路径、GIF 帧数和资源范围。</p></div><span class="jx-source-tag">pytest</span></li>
+          <li><div><strong>Installer</strong><p>验证 dry-run、不覆盖默认值、强制覆盖开关与隔离的 CODEX_HOME。</p></div><span class="jx-source-tag">package tests</span></li>
+          <li><div><strong>Public boundary</strong><p>扫描本机绝对路径、凭证形态、私钥和内部标记，避免进入公开仓库与站点。</p></div><span class="jx-source-tag">public scan</span></li>
+        </ul>
+        <p class="otter-verification">Release evidence is reproducible from the public repository with <code>make check</code>.</p>
+      </section>
+
+      <section class="otter-section jx-container" id="limits">
+        <div class="otter-section__heading">
+          <div><p class="jx-eyebrow"><span class="jx-eyebrow__rule"></span>Public boundary</p><h2>刻意不混淆的三件事。</h2></div>
+          <p class="otter-limit">扩展动作不是 Codex 当前原生状态；角色设定不是 Agent 能力声明；页面预览不能替代本地安装与包校验。代码采用 MIT，角色图像与动画资产采用 CC BY 4.0。</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="jx-footer">
+    <div class="jx-footer__colophon"><strong>循迹獭 Xunji Otter</strong><br>Protocol-safe Codex pet and open animation assets.</div>
+    <nav class="jx-footer__index" aria-label="页脚导航">
+      <a href="https://estelledc.github.io/">← Jason Xun</a>
+      <a href="https://estelledc.github.io/work/">Work</a>
+      <a href="https://github.com/estelledc/xunji-otter" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/estelledc/xunji-otter/blob/main/LICENSE-ASSETS.md" target="_blank" rel="noopener">Asset license ↗</a>
+    </nav>
+    <div class="jx-footer__stamp">Jason DS 2.2.0<br>Reviewed 2026.07</div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
 </html>

@@ -68,15 +68,17 @@ python scripts/install.py --force
 
 安装后若 Codex 尚未显示循迹獭，请刷新宠物列表或重启 Codex。
 
-## 本地预览
+## 展示页
 
-静态预览页不需要前端构建工具。从仓库根目录启动任意静态服务器：
+公开展示页与 GitHub Pages 使用同一份确定性构建结果，不需要前端依赖：
 
 ```bash
-python -m http.server 8000
+make serve
 ```
 
-然后打开 `http://localhost:8000/docs/`。页面会读取扩展动画 manifest 并生成 GIF 卡片。
+然后打开 `http://localhost:8000/`。页面会读取扩展动画 manifest，展示 Codex 核心协议、六组 GIF 动作、安装步骤、验证证据和公开边界。
+
+线上地址：<https://estelledc.github.io/xunji-otter/>
 
 ## 校验
 
@@ -89,6 +91,7 @@ make check
 - Codex manifest 与 v2 WebP 的尺寸、格式、透明通道
 - 扩展动画 manifest 的状态、帧数与相对路径
 - 安装器的 dry-run、默认不覆盖与 `CODEX_HOME` 隔离
+- GitHub Pages 构建产物、元数据、链接与展示素材
 - 公开仓库敏感信息和本机绝对路径扫描
 
 修改透明帧后，可重新生成 GIF 和扩展动作总览：
