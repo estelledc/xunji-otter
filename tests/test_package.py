@@ -64,3 +64,10 @@ def test_installer_is_scoped_and_refuses_overwrite(tmp_path: Path) -> None:
 def test_preview_entrypoint_exists() -> None:
     assert (ROOT / "docs" / "index.html").is_file()
     assert (ROOT / "docs" / "app.js").is_file()
+
+
+def test_github_pages_artifact_builds() -> None:
+    built = run("scripts/build_site.py")
+    assert built.returncode == 0, built.stdout
+    validated = run("scripts/validate_site.py")
+    assert validated.returncode == 0, validated.stdout

@@ -1,11 +1,14 @@
 PYTHON ?= python3
 
-.PHONY: check extras validate test public-scan serve
+.PHONY: check extras site validate test public-scan serve
 
 check: validate test public-scan
 
 extras:
 	$(PYTHON) scripts/build_extras.py
+
+site:
+	$(PYTHON) scripts/build_site.py
 
 validate:
 	$(PYTHON) scripts/validate_pet.py
@@ -16,5 +19,5 @@ test:
 public-scan:
 	$(PYTHON) scripts/public_scan.py
 
-serve:
-	$(PYTHON) -m http.server 8000
+serve: site
+	$(PYTHON) -m http.server 8000 --directory .site

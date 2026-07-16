@@ -19,3 +19,4 @@ build/
 # Local preview and QA output. Published frames, GIFs, and WebP assets are tracked.
 .preview/
 .qa/
+.site/
