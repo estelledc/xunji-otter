@@ -1,0 +1,65 @@
+.github/workflows/ci.yml
+  s_cb6216855fff95::t_1c27a10fb39f8b 1-28
+.gitignore
+  s_cb6216855fff95::t_3b9fa6ba530469 1-21
+AGENTS.md
+  s_cb6216855fff95::t_13bdcc32e0fa60 1-29
+CHANGELOG.md
+  s_cb6216855fff95::t_18170f99e5f671 1-20
+CONTRIBUTING.md
+  s_cb6216855fff95::t_b412799778c0a9 1-40
+LICENSE
+  s_cb6216855fff95::t_8ea7624e95e2d5 1-21
+LICENSE-ASSETS.md
+  s_cb6216855fff95::t_04e7378e7cc19c 1-25
+Makefile
+  s_cb6216855fff95::t_ab6f71dc99d7ad 1-20
+README.md
+  s_cb6216855fff95::t_21aeec21c4f9ea 1-115
+SECURITY.md
+  s_cb6216855fff95::t_d2271b7ebfafed 1-18
+docs/animation-map.md
+  s_cb6216855fff95::t_a6cc46070a7501 1-22
+docs/app.js
+  s_cb6216855fff95::t_63808d8f8c9066 1-35
+docs/asset-provenance.md
+  s_cb6216855fff95::t_cdd76c5d5e94c2 1-18
+docs/index.html
+  s_cb6216855fff95::t_533d77635b3baf 1-42
+docs/styles.css
+  s_cb6216855fff95::t_6dbd57dcfcf3fe 1-51
+extras/animations.json
+  s_cb6216855fff95::t_91b1636b1f8c1d 1-101
+packages/codex/xunji-otter/pet.json
+  s_cb6216855fff95::t_a6ca261e872c59 1-7
+requirements-dev.txt
+  s_cb6216855fff95::t_4b1d5eac07863e 1-2
+scripts/build_extras.py
+  s_cb6216855fff95::t_d69636001c61e6 1-65
+scripts/install.py
+  s_cb6216855fff95::t_1eee9b12e9147a 1-54
+scripts/public_scan.py
+  s_cb6216855fff95::t_e731bbf32e5e01 1-47
+scripts/validate_pet.py
+  s_cb6216855fff95::t_e177975b9551fc 1-171
+tests/test_package.py
+  s_cb6216855fff95::t_1d8c31f0f5e8ab 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "d2a92f6a08444bfe388ce4c907e3467110e3a45f",
+  "prompts": {},
+  "sessions": {
+    "s_cb6216855fff95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f2d5f741-c5ef-46d3-a77a-eef1d9d69b5b",
+        "model": "unknown"
+      },
+      "human_author": "zhouxun <zhouxun.13@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
